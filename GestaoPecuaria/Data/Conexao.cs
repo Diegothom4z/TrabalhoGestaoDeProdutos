@@ -11,7 +11,7 @@ namespace SistemaGestaoDeProdutos.Data
     internal class Conexao
     {
         static MySqlConnection _conexao;
-        static string strconexao = "server=localhost; uid=root; pwd=root; database=SistemaGestaoDeProdutos";
+        static string strconexao = "server=localhost; uid=root; pwd=root; database=sistemagestaodeprodutos";
 
         public static MySqlConnection Conectar()
         {

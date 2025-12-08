@@ -16,7 +16,7 @@ namespace SistemaGestaoDeProdutos.dao
         {
             try
             {
-                string sql = "INSERT INTO Produtos (nomeProduto, marca, codigo, dataValidade," +
+                string sql = "INSERT INTO produtos (nomeProduto, marca, codigo, dataValidade," +
                     "categoria, precoVenda, estoque, descricao) VALUES" +
                 "(@nomeProduto, @marca, @codigo, @dataValidade, @categoria," +
                 "@precoVenda, @estoque, @descricao)";
@@ -46,7 +46,7 @@ namespace SistemaGestaoDeProdutos.dao
         {
             try
             {
-                string sql = "UPDATE Produtos SET nomeProduto = @nomeProduto, marca = @marca, codigo = @codigo, dataValidade = @dataValidade," +
+                string sql = "UPDATE produtos SET nomeProduto = @nomeProduto, marca = @marca, codigo = @codigo, dataValidade = @dataValidade," +
                     "cartegoria = @peso, precoVenda = @precoVenda, qtdestoque = @qtdestoque, descricao = @descricao" +
                     "WHERE idProdutos = @idProdutos;";
 
@@ -76,7 +76,7 @@ namespace SistemaGestaoDeProdutos.dao
 
             try
             {
-                string select = "SELECT * FROM Produtos ORDER BY nomeProduto";
+                string select = "SELECT * FROM produtos ORDER BY nomeProduto";
 
                 MySqlCommand comando = new MySqlCommand(select, Conexao.Conectar());
                 MySqlDataAdapter da = new MySqlDataAdapter(comando);
@@ -98,7 +98,7 @@ namespace SistemaGestaoDeProdutos.dao
         {
             try
             {
-                string sql = "DELETE FROM Produtos WHERE nomeProduto = @nomeProduto";
+                string sql = "DELETE FROM produtos WHERE nomeProduto = @nomeProduto";
 
                 MySqlCommand comando = new MySqlCommand(sql, Conexao.Conectar());
                 comando.Parameters.AddWithValue("@nomeProduto", nomeProduto);

@@ -41,7 +41,7 @@
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(479, 65);
             this.label1.TabIndex = 20;
-            this.label1.Text = "Listar Animais";
+            this.label1.Text = "Listar Produtos";
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // btListar
@@ -64,7 +64,7 @@
             // 
             this.dgvListarProdutos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvListarProdutos.Location = new System.Drawing.Point(14, 75);
-            this.dgvListarProdutos.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.dgvListarProdutos.Margin = new System.Windows.Forms.Padding(2);
             this.dgvListarProdutos.Name = "dgvListarProdutos";
             this.dgvListarProdutos.RowHeadersWidth = 51;
             this.dgvListarProdutos.RowTemplate.Height = 24;
@@ -79,7 +79,7 @@
             this.Controls.Add(this.dgvListarProdutos);
             this.Controls.Add(this.btListar);
             this.Controls.Add(this.label1);
-            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "FormListarProduto";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Lista de Produtos";

@@ -58,7 +58,7 @@
             this.btCadastrarProduto.Name = "btCadastrarProduto";
             this.btCadastrarProduto.Size = new System.Drawing.Size(353, 54);
             this.btCadastrarProduto.TabIndex = 1;
-            this.btCadastrarProduto.Text = "Cadastrar Animal";
+            this.btCadastrarProduto.Text = "Cadastrar Produto";
             this.btCadastrarProduto.UseVisualStyleBackColor = false;
             this.btCadastrarProduto.Click += new System.EventHandler(this.btCadastrarProduto_Click);
             // 
@@ -82,7 +82,7 @@
             this.btAtualizarProduto.Name = "btAtualizarProduto";
             this.btAtualizarProduto.Size = new System.Drawing.Size(127, 54);
             this.btAtualizarProduto.TabIndex = 3;
-            this.btAtualizarProduto.Text = "Atualizar Animal";
+            this.btAtualizarProduto.Text = "Atualizar Produto";
             this.btAtualizarProduto.UseVisualStyleBackColor = false;
             this.btAtualizarProduto.Click += new System.EventHandler(this.btAtualizarProduto_Click);
             // 
@@ -98,7 +98,7 @@
             this.btListarProduto.Name = "btListarProduto";
             this.btListarProduto.Size = new System.Drawing.Size(207, 54);
             this.btListarProduto.TabIndex = 4;
-            this.btListarProduto.Text = "Listar Animais";
+            this.btListarProduto.Text = "Listar Produtos";
             this.btListarProduto.UseVisualStyleBackColor = false;
             this.btListarProduto.Click += new System.EventHandler(this.btListarProduto_Click);
             // 
@@ -114,7 +114,7 @@
             this.btExcluirProduto.Name = "btExcluirProduto";
             this.btExcluirProduto.Size = new System.Drawing.Size(353, 54);
             this.btExcluirProduto.TabIndex = 6;
-            this.btExcluirProduto.Text = "Excluir Animal";
+            this.btExcluirProduto.Text = "Remover Produto";
             this.btExcluirProduto.UseVisualStyleBackColor = false;
             this.btExcluirProduto.Click += new System.EventHandler(this.btExcluirProduto_Click);
             // 
