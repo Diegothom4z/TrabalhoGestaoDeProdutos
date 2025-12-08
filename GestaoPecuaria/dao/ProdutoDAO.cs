@@ -27,8 +27,8 @@ namespace SistemaGestaoDeProdutos.dao
                 comando.Parameters.AddWithValue("nomeProduto", produtos.nomeProduto);
                 comando.Parameters.AddWithValue("marca", produtos.marca);
                 comando.Parameters.AddWithValue("codigo", produtos.codigo);
-                comando.Parameters.AddWithValue("dataValidade", produtos.dataValidade);
-                //comando.Parameters.Add("@dataValidade", MySqlDbType.Date).Value = produtos.dataValidade.ToDateTime(DateTime.MinValue);
+                //comando.Parameters.AddWithValue("dataValidade", produtos.dataValidade);
+                comando.Parameters.Add("@dataValidade", MySqlDbType.Date).Value = produtos.dataValidade;
                 comando.Parameters.AddWithValue("categoria", produtos.categoria);
                 comando.Parameters.AddWithValue("precoVenda", produtos.precoVenda);
                 comando.Parameters.AddWithValue("estoque", produtos.qtdEstoque);
@@ -46,30 +46,41 @@ namespace SistemaGestaoDeProdutos.dao
         {
             try
             {
-                string sql = "UPDATE produtos SET nomeProduto = @nomeProduto, marca = @marca, codigo = @codigo, dataValidade = @dataValidade," +
-                    "cartegoria = @peso, precoVenda = @precoVenda, qtdestoque = @qtdestoque, descricao = @descricao" +
-                    "WHERE idProdutos = @idProdutos;";
+                string sql = "UPDATE produtos SET " +
+                             "nomeProduto = @nomeProduto, " +
+                             "marca = @marca, " +
+                             "codigo = @codigo, " +
+                             "dataValidade = @dataValidade, " +
+                             "categoria = @categoria, " +
+                             "precoVenda = @precoVenda, " +
+                             "estoque = @estoque, " +
+                             "descricao = @descricao " +
+                             "WHERE idProdutos = @idProdutos;";
 
                 MySqlCommand comando = new MySqlCommand(sql, Conexao.Conectar());
 
-                comando.Parameters.AddWithValue("nomeProduto", produtos.nomeProduto);
-                comando.Parameters.AddWithValue("marca", produtos.marca);
-                comando.Parameters.AddWithValue("codigo", produtos.codigo);
-                comando.Parameters.AddWithValue("dataValidade", produtos.dataValidade);
-                comando.Parameters.AddWithValue("categoria", produtos.categoria);
-                comando.Parameters.AddWithValue("precoVenda", produtos.precoVenda);
-                comando.Parameters.AddWithValue("estoque", produtos.qtdEstoque);
-                comando.Parameters.AddWithValue("descricao", produtos.descricao);
-                comando.Parameters.AddWithValue("idProdutos", produtos.idProduto);
+                comando.Parameters.AddWithValue("@nomeProduto", produtos.nomeProduto);
+                comando.Parameters.AddWithValue("@marca", produtos.marca);
+                comando.Parameters.AddWithValue("@codigo", produtos.codigo);
+                comando.Parameters.Add("@dataValidade", MySqlDbType.Date).Value = produtos.dataValidade;
+                comando.Parameters.AddWithValue("@categoria", produtos.categoria);
+                comando.Parameters.AddWithValue("@precoVenda", produtos.precoVenda);
+                comando.Parameters.AddWithValue("@estoque", produtos.qtdEstoque);
+                comando.Parameters.AddWithValue("@descricao", produtos.descricao);
+                comando.Parameters.AddWithValue("@idProdutos", produtos.idProduto);
 
-                comando.ExecuteNonQuery();
+                var linhas = comando.ExecuteNonQuery();
                 Conexao.FecharConexao();
+
+                if (linhas == 0)
+                    throw new Exception("Nenhum registro foi atualizado (verifique o idProduto).");
             }
             catch (Exception ex)
             {
-                throw new Exception("Erro ao conectar com o banco de dados: " + ex.Message);
+                throw new Exception("Erro ao atualizar produto: " + ex.Message);
             }
         }
+
         public DataTable ListarProdutos()
         {
             DataTable dt = new DataTable();
@@ -94,7 +105,9 @@ namespace SistemaGestaoDeProdutos.dao
             
             return dt;
         }
-        public void ExcluirProduto(string nomeProduto)
+
+        //remove o produto pelo nome
+        public void ExcluirProdutoNome(string nomeProduto)
         {
             try
             {
@@ -102,6 +115,25 @@ namespace SistemaGestaoDeProdutos.dao
 
                 MySqlCommand comando = new MySqlCommand(sql, Conexao.Conectar());
                 comando.Parameters.AddWithValue("@nomeProduto", nomeProduto);
+
+                comando.ExecuteNonQuery();
+                Conexao.FecharConexao();
+            }
+            catch (Exception ex)
+            {
+                throw new Exception("Erro ao conectar ao banco de dados " + ex.Message);
+            }
+        }
+
+        //remove o produto pelo codigo
+        public void ExcluirProdutoCodigo(string codigo)
+        {
+            try
+            {
+                string sql = "DELETE FROM produtos WHERE codigo = @codigo";
+
+                MySqlCommand comando = new MySqlCommand(sql, Conexao.Conectar());
+                comando.Parameters.AddWithValue("@codigo", codigo);
 
                 comando.ExecuteNonQuery();
                 Conexao.FecharConexao();

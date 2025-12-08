@@ -46,6 +46,7 @@
             this.label3 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
+            this.btCadastrarProduto = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // label9
@@ -113,7 +114,7 @@
             this.btCadastrar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btCadastrar.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btCadastrar.ForeColor = System.Drawing.Color.Transparent;
-            this.btCadastrar.Location = new System.Drawing.Point(158, 330);
+            this.btCadastrar.Location = new System.Drawing.Point(158, 325);
             this.btCadastrar.Name = "btCadastrar";
             this.btCadastrar.Size = new System.Drawing.Size(187, 50);
             this.btCadastrar.TabIndex = 32;
@@ -226,11 +227,28 @@
             this.label1.Text = "Atualizar Produto";
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
+            // btCadastrarProduto
+            // 
+            this.btCadastrarProduto.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(128)))), ((int)(((byte)(255)))));
+            this.btCadastrarProduto.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btCadastrarProduto.FlatAppearance.BorderSize = 0;
+            this.btCadastrarProduto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btCadastrarProduto.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btCadastrarProduto.ForeColor = System.Drawing.Color.Transparent;
+            this.btCadastrarProduto.Location = new System.Drawing.Point(376, 325);
+            this.btCadastrarProduto.Name = "btCadastrarProduto";
+            this.btCadastrarProduto.Size = new System.Drawing.Size(97, 50);
+            this.btCadastrarProduto.TabIndex = 39;
+            this.btCadastrarProduto.Text = "Cadastrar Produto";
+            this.btCadastrarProduto.UseVisualStyleBackColor = false;
+            this.btCadastrarProduto.Click += new System.EventHandler(this.btCadastrarProduto_Click);
+            // 
             // FormAtualizarProduto
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(500, 390);
+            this.Controls.Add(this.btCadastrarProduto);
             this.Controls.Add(this.label9);
             this.Controls.Add(this.textDataValidade);
             this.Controls.Add(this.label4);
@@ -249,7 +267,7 @@
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
-            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "FormAtualizarProduto";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Atualizar Produto";
@@ -278,5 +296,6 @@
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Button btCadastrarProduto;
     }
 }

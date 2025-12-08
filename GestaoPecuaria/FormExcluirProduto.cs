@@ -24,8 +24,12 @@ namespace GestaoPecuaria
             {
                 ProdutoDAO dao = new ProdutoDAO();
 
+                //nome do produto
                 string nomeProduto = txtNomeProduto.Text;
-                dao.ExcluirProduto(nomeProduto);
+                dao.ExcluirProdutoNome(nomeProduto);
+                //codigo do produto
+                string codigo = txtNomeProduto.Text;
+                dao.ExcluirProdutoCodigo(codigo);
 
                 txtNomeProduto.Clear();
 

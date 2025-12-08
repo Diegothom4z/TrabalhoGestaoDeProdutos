@@ -98,5 +98,14 @@ namespace GestaoPecuaria
                 MessageBox.Show("Erro ao cadastrar um novo produto: " + ex.Message, "Castrar Produto", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
+
+        //botão que leva para o forms de atualização de produto
+        private void btAtualizarProduto_Click(object sender, EventArgs e)
+        {
+            FormAtualizarProduto form = new FormAtualizarProduto();
+            form.ShowDialog();
+
+            Close();
+        }
     }
 }

@@ -46,6 +46,7 @@
             this.label4 = new System.Windows.Forms.Label();
             this.textDataValidade = new System.Windows.Forms.TextBox();
             this.label9 = new System.Windows.Forms.Label();
+            this.btAtualizarProduto = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // label1
@@ -227,11 +228,28 @@
             this.label9.TabIndex = 20;
             this.label9.Text = "Data. Validade:";
             // 
+            // btAtualizarProduto
+            // 
+            this.btAtualizarProduto.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
+            this.btAtualizarProduto.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btAtualizarProduto.FlatAppearance.BorderSize = 0;
+            this.btAtualizarProduto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btAtualizarProduto.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btAtualizarProduto.ForeColor = System.Drawing.Color.Transparent;
+            this.btAtualizarProduto.Location = new System.Drawing.Point(376, 325);
+            this.btAtualizarProduto.Name = "btAtualizarProduto";
+            this.btAtualizarProduto.Size = new System.Drawing.Size(97, 50);
+            this.btAtualizarProduto.TabIndex = 21;
+            this.btAtualizarProduto.Text = "Atualizar Produto";
+            this.btAtualizarProduto.UseVisualStyleBackColor = false;
+            this.btAtualizarProduto.Click += new System.EventHandler(this.btAtualizarProduto_Click);
+            // 
             // FormCadastrarProduto
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(500, 390);
+            this.Controls.Add(this.btAtualizarProduto);
             this.Controls.Add(this.label9);
             this.Controls.Add(this.textDataValidade);
             this.Controls.Add(this.label4);
@@ -278,5 +296,6 @@
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.TextBox textDataValidade;
         private System.Windows.Forms.Label label9;
+        private System.Windows.Forms.Button btAtualizarProduto;
     }
 }

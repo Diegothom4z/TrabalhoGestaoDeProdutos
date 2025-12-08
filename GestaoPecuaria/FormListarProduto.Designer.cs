@@ -39,7 +39,7 @@
             this.label1.Font = new System.Drawing.Font("Arial", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.Location = new System.Drawing.Point(10, 7);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(479, 65);
+            this.label1.Size = new System.Drawing.Size(613, 65);
             this.label1.TabIndex = 20;
             this.label1.Text = "Listar Produtos";
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -52,7 +52,7 @@
             this.btListar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btListar.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btListar.ForeColor = System.Drawing.Color.Transparent;
-            this.btListar.Location = new System.Drawing.Point(150, 399);
+            this.btListar.Location = new System.Drawing.Point(219, 399);
             this.btListar.Name = "btListar";
             this.btListar.Size = new System.Drawing.Size(187, 50);
             this.btListar.TabIndex = 31;
@@ -62,20 +62,21 @@
             // 
             // dgvListarProdutos
             // 
+            this.dgvListarProdutos.AllowUserToOrderColumns = true;
             this.dgvListarProdutos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvListarProdutos.Location = new System.Drawing.Point(14, 75);
             this.dgvListarProdutos.Margin = new System.Windows.Forms.Padding(2);
             this.dgvListarProdutos.Name = "dgvListarProdutos";
             this.dgvListarProdutos.RowHeadersWidth = 51;
             this.dgvListarProdutos.RowTemplate.Height = 24;
-            this.dgvListarProdutos.Size = new System.Drawing.Size(475, 303);
+            this.dgvListarProdutos.Size = new System.Drawing.Size(609, 303);
             this.dgvListarProdutos.TabIndex = 32;
             // 
             // FormListarProduto
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(500, 461);
+            this.ClientSize = new System.Drawing.Size(634, 461);
             this.Controls.Add(this.dgvListarProdutos);
             this.Controls.Add(this.btListar);
             this.Controls.Add(this.label1);

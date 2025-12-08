@@ -77,7 +77,8 @@ namespace GestaoPecuaria
                     txtNomeProduto.Focus();
 
                     ProdutoDAO DAO = new ProdutoDAO();
-                    DAO.Cadastrar(a);
+                    DAO.Atualizar(a);
+
                 }
                 else
                 {
@@ -98,6 +99,15 @@ namespace GestaoPecuaria
             {
                 MessageBox.Show("Erro ao atualizar o produto: " + ex.Message, "Atualizar produto", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
+        }
+
+        //leva ao forms de cadastro de produto
+        private void btCadastrarProduto_Click(object sender, EventArgs e)
+        {
+            FormCadastrarProduto forms = new FormCadastrarProduto();
+            forms.ShowDialog();
+
+            Close();
         }
     }
 }
